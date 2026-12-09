@@ -1,187 +1,52 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>나의 개인 홈페이지</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MY PORTFOLIO</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-
-    <!-- 상단 메뉴 -->
-    <header>
-        <h1>MY WEBSITE</h1>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- 메인 화면 -->
-        <section id="home" class="home">
-            <div class="home-text">
-                <h2>안녕하세요!</h2>
-                <p>나의 개인 홈페이지입니다.</p>
-                <button id="aboutButton">자기소개 보기</button>
-            </div>
-
-            <div class="profile">
-                프로필 사진
-            </div>
-        </section>
-
-        <!-- 자기소개 영역 -->
-        <section id="about">
-
-            <h2>ABOUT ME</h2>
-            <p class="section-description">저를 소개합니다.</p>
-
-            <div class="about-container">
-
-                <!-- 기본 정보 -->
-                <div class="about-card">
-                    <h3>기본 정보</h3>
-                    <p>이름 : </p>
-                    <p>생년월일 : </p>
-                    <p>거주 지역 : </p>
-                </div>
-
-                <!-- 학교 및 전공 -->
-                <div class="about-card">
-                    <h3>학교 및 전공</h3>
-                    <p>학교 : </p>
-                    <p>학과 : </p>
-                    <p>학년 : </p>
-                </div>
-
-                <!-- 취미 -->
-                <div class="about-card">
-                    <h3>취미</h3>
-                    <ul>
-                        <li>취미 활동 1</li>
-                        <li>취미 활동 2</li>
-                        <li>취미 활동 3</li>
-                    </ul>
-                </div>
-
-                <!-- 관심 분야 -->
-                <div class="about-card">
-                    <h3>관심 분야</h3>
-                    <ul>
-                        <li>웹 / 앱 개발</li>
-                        <li>게임 개발</li>
-                        <li>인공지능</li>
-                    </ul>
-                </div>
-
-                <!-- 목표 및 가치관 -->
-                <div class="about-card goal-card">
-                    <h3>나의 목표 및 가치관</h3>
-                    <p>
-                        앞으로 이루고 싶은 목표와 
-                        나의 가치관을 작성하는 공간입니다.
-                    </p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- 프로젝트 영역 -->
-        <section id="projects">
-
-            <h2>PROJECTS</h2>
-            <p class="section-description">
-                지금까지 진행한 프로젝트
-            </p>
-
-            <!-- 대표 프로젝트 -->
-            <article class="featured-project">
-
-                <div class="featured-image">
-                    대표 프로젝트 이미지
-                </div>
-
-                <div class="featured-info">
-                    <span>FEATURED PROJECT</span>
-                    <h3>대표 프로젝트</h3>
-
-                    <p>대표 프로젝트에 대한 소개입니다.</p>
-                    <p>개발 기간 : </p>
-                    <p>사용 기술 : </p>
-                    <p>담당 역할 : </p>
-                    <p>주요 기능 : </p>
-                </div>
-
-            </article>
-
-            <!-- 전체 프로젝트 -->
-            <!-- 처음에는 화면에 표시하지 않음 -->
-            <div id="allProjects" hidden>
-
-                <h3 class="all-project-title">
-                    ALL PROJECTS
-                </h3>
-
-                <div class="project-container">
-
-                    <article class="project">
-                        <div class="project-image">이미지</div>
-                        <h3>프로젝트 1</h3>
-                        <p>프로젝트 설명</p>
-                    </article>
-
-                    <article class="project">
-                        <div class="project-image">이미지</div>
-                        <h3>프로젝트 2</h3>
-                        <p>프로젝트 설명</p>
-                    </article>
-
-                    <article class="project">
-                        <div class="project-image">이미지</div>
-                        <h3>프로젝트 3</h3>
-                        <p>프로젝트 설명</p>
-                    </article>
-
-                </div>
-
-            </div>
-
-            <!-- 전체 프로젝트 보기 버튼 -->
-            <div class="button-container">
-                <button id="projectButton"
-                        aria-expanded="false"
-                        aria-controls="allProjects">
-                    전체 프로젝트 보기 ▼
-                </button>
-            </div>
-
-        </section>
-
-        <!-- 연락처 -->
-        <section id="contact">
-
-            <h2>CONTACT</h2>
-
-            <p>Email : </p>
-            <p>GitHub : </p>
-            <p>SNS : </p>
-
-        </section>
-
-    </main>
-
-    <!-- 하단 영역 -->
-    <footer>
-        <p>&copy; 2026 MY WEBSITE</p>
-    </footer>
-
-    <script src="script.js"></script>
-
-</body>
-</html>
+<header class="header"><a class="logo" href="#home">MY PORTFOLIO</a><nav aria-label="주 메뉴"><a href="#home">Home</a><a href="#about">About Me</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section id="home" class="hero" aria-label="메인 배너">
+<div class="slide active"><div class="hero-copy"><p class="eyebrow">WELCOME TO MY WEBSITE</p><h1>새로운 가능성을<br>만들어갑니다.</h1><p>새로운 기술을 배우고, 직접 만든 프로젝트를 소개합니다.</p><a class="pill" href="#about">자기소개 보기</a></div><div class="hero-art" aria-hidden="true"><div class="portrait"><span>PROFILE</span><span>사진을 넣어주세요</span></div></div></div>
+<div class="slide slide-dark" hidden><div class="hero-copy"><p class="eyebrow">MY FEATURED PROJECT</p><h2>아이디어를<br>현실로.</h2><p>직접 만든 프로젝트를 소개합니다.</p><a class="pill" href="#projects">프로젝트 보기</a></div><div class="hero-art" aria-hidden="true"><div class="device"><div class="device-screen">MediNavi<span>AI · Healthcare</span></div></div></div></div>
+<button class="arrow prev" aria-label="이전 배너">&#10094;</button><button class="arrow next" aria-label="다음 배너">&#10095;</button><div class="dots"><button class="dot active" aria-label="첫 번째 배너" aria-current="true"></button><button class="dot" aria-label="두 번째 배너" aria-current="false"></button></div>
+</section>
+<section id="about" class="section"><h2>About Me</h2><p class="subtitle">저를 소개합니다.</p><div class="about-grid">
+<article class="info"><span class="number">01 / PROFILE</span><h3>기본 정보</h3><dl><dt>이름</dt><dd>이름 입력</dd><dt>한 줄 소개</dt><dd>자기소개 입력</dd></dl></article>
+<article class="info"><span class="number">02 / EDUCATION</span><h3>학교 및 전공</h3><dl><dt>학교</dt><dd>경남대학교</dd><dt>전공</dt><dd>컴퓨터공학부</dd><dt>학년</dt><dd>학년 입력</dd></dl></article>
+<article class="info"><span class="number">03 / HOBBIES</span><h3>취미</h3><p>취미 활동을 작성해주세요.</p></article>
+<article class="info"><span class="number">04 / INTERESTS</span><h3>관심 분야</h3><div class="tags"><span>웹 개발</span><span>앱 개발</span><span>인공지능</span><span>게임 개발</span></div></article>
+<article class="info goal"><span class="number">05 / MY VISION</span><h3>나의 목표 및 가치관</h3><p>앞으로 이루고 싶은 목표를 작성해주세요.</p></article>
+</div></section>
+<section id="projects" class="section"><h2>My Projects</h2><p class="subtitle">아이디어에서 시작된 나의 프로젝트</p><article class="featured"><div class="featured-copy"><span class="eyebrow">FEATURED PROJECT</span><h3>MediNavi</h3><p>증상을 입력하면 적합한 진료과와 의료기관을 찾을 수 있도록 돕는 AI 기반 의료기관 탐색 서비스입니다.</p><p>자연어 검색 · 병원 정보 검색 · 지도 · 응급 안내 · 다국어 지원</p></div><div class="featured-art"><div class="device"><div class="device-screen">MediNavi<span>AI · Healthcare</span></div></div></div></article>
+<div class="center"><button class="pill" id="projectButton" aria-expanded="false" aria-controls="allProjects">전체 프로젝트 보기 +</button></div>
+<div id="allProjects" hidden>
+<h3 class="list-heading">All Projects</h3>
+<div class="project-grid">
+    <article class="project">
+        <div class="thumbnail maze">MAZE ESCAPE</div>
+        <h4>미로 탈출 게임</h4>
+        <p class="tech">C · DFS · BFS</p>
+        <p>자동으로 생성되는 미로에서 열쇠를 찾아 출구까지 탈출하는 콘솔 게임입니다. 난이도별 제한 시간과 함정, 몬스터, 힌트 등 다양한 요소를 추가했습니다.</p>
+    </article>
+    <article class="project">
+        <div class="thumbnail boss">BOSS GAME</div>
+        <h4>보스게임</h4>
+        <p class="tech">JavaScript · p5.js · Node.js · SQLite</p>
+        <p>검을 휘두르고 대시하며 다양한 공격 패턴을 피하는 10단계 보스 전투 게임입니다. 단계별 탄막과 레이저 공격, 캐릭터 선택, 회원가입 및 로그인 기능을 구현했습니다.</p>
+    </article>
+    <article class="project">
+        <div class="thumbnail textanalyzer">TEXT ANALYZER</div>
+        <h4>텍스트분석기</h4>
+        <p class="tech">C · UTF-8 · 해시 테이블</p>
+        <p>한글과 영어 텍스트의 글자 수, 단어 수, 문장 통계와 단어 빈도를 분석하는 프로그램입니다. 조사 및 불용어 처리, 글자 수 제한 확인, 두 글 비교와 결과 저장 기능을 제공합니다.</p>
+    </article>
+</div>
+</div></section>
+<section id="contact" class="section contact"><h2>Contact</h2><p class="subtitle">저와 함께 새로운 가능성을 만들어보세요.</p><div class="contact-grid"><div><h3>Email</h3><p>이메일 입력</p></div><div><h3>GitHub</h3><p>GitHub 주소 입력</p></div><div><h3>SNS</h3><p>SNS 주소 입력</p></div></div></section>
+</main><footer><div><strong>MY PORTFOLIO</strong><a href="#home">맨 위로 ↑</a></div><p>© 2026 MY PORTFOLIO. All rights reserved.</p><p>개인 웹프로그래밍 수업 프로젝트</p></footer>
+</body></html>
