@@ -159,3 +159,328 @@
     }
 
 }
+
+
+/* =================================
+   다크모드 전환 버튼
+================================= */
+
+.header nav {
+    align-items: center;
+}
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 8px;
+    margin-left: 5px;
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+    background-color: #f4f4f4;
+    color: #111111;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.theme-toggle svg {
+    width: 18px;
+    height: 18px;
+}
+
+.theme-toggle:hover {
+    background-color: #e5e5e5;
+    transform: rotate(15deg);
+}
+
+/* 기본 상태에서는 태양 아이콘 숨기기 */
+.theme-toggle .sun-icon {
+    display: none;
+}
+
+
+/* =================================
+   다크모드 전체 설정
+================================= */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #eeeeee;
+    color-scheme: dark;
+}
+
+/* 상단 메뉴 */
+body.dark-mode .header {
+    background-color: #181818;
+    border-bottom-color: #333333;
+}
+
+body.dark-mode .logo,
+body.dark-mode nav a {
+    color: #ffffff;
+}
+
+body.dark-mode nav a:hover {
+    color: #8ca9ff;
+}
+
+/* 다크모드 버튼 */
+body.dark-mode .theme-toggle {
+    background-color: #303030;
+    border-color: #444444;
+    color: #facc15;
+}
+
+body.dark-mode .theme-toggle:hover {
+    background-color: #404040;
+}
+
+/* 다크모드에서는 달 아이콘 숨기기 */
+body.dark-mode .theme-toggle .moon-icon {
+    display: none;
+}
+
+/* 다크모드에서는 태양 아이콘 표시 */
+body.dark-mode .theme-toggle .sun-icon {
+    display: block;
+}
+
+
+/* =================================
+   메인 배너
+================================= */
+
+body.dark-mode .slide {
+    background: linear-gradient(
+        120deg,
+        #1a2433,
+        #34465c
+    );
+    color: #ffffff;
+}
+
+body.dark-mode .slide-dark {
+    background: linear-gradient(
+        120deg,
+        #101820,
+        #203c50
+    );
+}
+
+body.dark-mode .hero-copy p {
+    color: #d0d6df;
+}
+
+body.dark-mode .portrait {
+    background: linear-gradient(
+        145deg,
+        #43536a,
+        #263548
+    );
+    color: #eeeeee;
+}
+
+body.dark-mode .arrow {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+body.dark-mode .dots {
+    background-color: #303030;
+}
+
+body.dark-mode .dot {
+    background-color: #777777;
+}
+
+body.dark-mode .dot.active {
+    background-color: #ffffff;
+}
+
+
+/* =================================
+   About Me 영역
+================================= */
+
+body.dark-mode .info {
+    background-color: #242424;
+    color: #eeeeee;
+}
+
+body.dark-mode .info:hover {
+    background-color: #303030;
+}
+
+body.dark-mode .info h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .info dd {
+    color: #cccccc;
+}
+
+body.dark-mode .number {
+    color: #8ca9ff;
+}
+
+body.dark-mode .subtitle {
+    color: #b0b0b0;
+}
+
+body.dark-mode .tags span {
+    background-color: #383838;
+    color: #eeeeee;
+}
+
+
+/* =================================
+   프로젝트 영역
+================================= */
+
+body.dark-mode .featured {
+    background: linear-gradient(
+        120deg,
+        #1b3038,
+        #284b50
+    );
+    color: #ffffff;
+}
+
+body.dark-mode .featured-copy p {
+    color: #d5e2e5;
+}
+
+body.dark-mode .project {
+    background-color: #242424;
+    color: #ffffff;
+}
+
+body.dark-mode .project:hover {
+    background-color: #303030;
+}
+
+body.dark-mode .project p {
+    color: #cccccc;
+}
+
+body.dark-mode .project .tech {
+    color: #8ca9ff;
+}
+
+
+/* =================================
+   일반 버튼
+================================= */
+
+body.dark-mode .pill {
+    background-color: #ffffff;
+    color: #111111;
+    border-color: #ffffff;
+}
+
+body.dark-mode .pill:hover {
+    background-color: #dddddd;
+    color: #111111;
+}
+
+
+/* =================================
+   Contact 영역
+================================= */
+
+body.dark-mode .contact-panel {
+    background-color: #1c1c1c;
+    border-color: #383838;
+}
+
+body.dark-mode .contact-panel h2,
+body.dark-mode .contact-item h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .contact-icon {
+    color: #eeeeee;
+}
+
+body.dark-mode .contact-grid p {
+    color: #cccccc;
+}
+
+body.dark-mode .contact-link,
+body.dark-mode .contact-panel .contact-link {
+    color: #8ca9ff;
+}
+
+body.dark-mode .contact-panel .contact-link:hover {
+    color: #ffffff;
+}
+
+
+/* =================================
+   하단 Footer 영역
+================================= */
+
+body.dark-mode footer {
+    background-color: #181818;
+    border-top-color: #333333;
+    color: #aaaaaa;
+}
+
+body.dark-mode footer strong,
+body.dark-mode footer a {
+    color: #eeeeee;
+}
+
+
+/* =================================
+   부드러운 화면 전환
+================================= */
+
+body,
+.header,
+.info,
+.project,
+.featured,
+.contact-panel,
+footer {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* 모바일 화면 대응 */
+@media (max-width: 768px) {
+    .theme-toggle {
+        width: 32px;
+        height: 32px;
+        margin-left: 0;
+    }
+
+    .theme-toggle svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+
+/* 모션 감소 설정 대응 */
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .header,
+    .info,
+    .project,
+    .featured,
+    .contact-panel,
+    footer,
+    .theme-toggle {
+        transition: none;
+    }
+
+    .theme-toggle:hover {
+        transform: none;
+    }
+}
